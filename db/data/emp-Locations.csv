@@ -1,0 +1,3 @@
+ID,name,deescription,validFrom,validTo,createdAt,createdBy,modifiedAt,modifiedBy
+30826502-6f19-4875-a91b-685d31c3c9ef,name-30826502,deescription-30826502,2020-01-01T00:00:00.000Z,9999-12-31T23:59:59.000Z,2005-06-02T00:00:00.000Z,createdBy.icpvq@example.org,2011-08-05T00:00:00.000Z,modifiedBy.icpvq@example.net
+30826503-b253-4a14-aad2-5ed44d808701,name-30826503,deescription-30826503,2020-01-01T00:00:00.000Z,9999-12-31T23:59:59.000Z,2002-07-31T00:00:00.000Z,createdBy.icpvr@example.net,2010-05-24T00:00:00.000Z,modifiedBy.icpvr@example.net
